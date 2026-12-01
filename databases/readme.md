@@ -157,6 +157,8 @@ Standardized datasets for comparing ML methods
 | [PDBench](https://github.com/wells-wood-research/PDBench) | evaluating fixed-backbone sequence design algorithms  |
 | [RNAGym](https://github.com/MarksLab-DasLab/RNAGym) | suite for RNA fitness and structure prediction  |
 | [cofoldarena](https://cofoldarena.ai/) | a PDB-synced leaderboard of open models, updated weekly |
+| [tamarind.bio benchmarks](https://app.tamarind.bio/benchmarks) | updated results for FoldBench, CoFold Arena, OpenBench, Membrane PPI, POISK - Binder vs Decoy and ProteinBase Confidence |
+
 
 
 # Interesting repositories
