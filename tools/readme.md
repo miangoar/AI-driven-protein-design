@@ -571,5 +571,7 @@ Skills for agents
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Turn any AI agent into an AI Scientist with 166 scientific and research skills  |
 | [schematic-figure](https://github.com/lgwrightlab/schematic-figure) | draws publication-quality scientific schematic figures as vector code |
 | [RFD4-Proteina Agent Skills](https://github.com/RosettaCommons/RFD4-Proteina/tree/main/skills) | skills for RFD4-Proteina |
+| [Gromacs-Everything-Skill](https://github.com/MaybeBio/Gromacs-Everything-Skill) | Claude Code skill for Gromacs，designed for Molecular Dynamics Simulation Operation & QA |
+| []() |  |
 
 
