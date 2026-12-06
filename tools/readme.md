@@ -77,6 +77,8 @@ Tools for phylogenetic inference, tree reconstruction, and evolutionary analysis
 | [3diphy](https://github.com/nmatzke/3diphy) | Maximum likelihood structural phylogenetics by including Foldseek 3Di characters |
 | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) | toolkit for processing and analyzing MSAs and phylogenies |
 | [unicore](https://github.com/steineggerlab/unicore) | phylogenetic reconstruction with structural core genes using Foldseek and ProstT5 |
+| [fasttree](https://github.com/morgannprice/fasttree) | Approximately-Maximum-Likelihood Trees for Large Alignments |
+
 
 # Structure-level analysis
 Tools for analysis, manipulation, validation, and characterization of protein structures, including dynamics, interfaces, pockets, and interactions
