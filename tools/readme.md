@@ -50,7 +50,10 @@ Tools for sequence manipulation, search, comparison, and analysis of DNA, RNA, a
 | [biotite](https://www.biotite-python.org/latest/) | sequence and structure manipulation and analysis |
 | [MPI Bioinformatics Toolkit!](https://toolkit.tuebingen.mpg.de/) | multiple bioinformatics tools |
 | [riboseek](https://github.com/steineggerlab/riboseek) | fast and sensitive search of large RNA sequence sets |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Multiple sequence alignment
 Tools for building, trimming, evaluating, and manipulating multiple sequence alignments, from traditional algorithms to embedding-based methods
@@ -64,6 +67,10 @@ Tools for building, trimming, evaluating, and manipulating multiple sequence ali
 | [CIAlign](https://github.com/KatyBrown/CIAlign) | clean, interpret, visualise and edit MSAs |
 | [TWILIGHT](https://github.com/TurakhiaLab/TWILIGHT) | ultrafast and ultralarge MSA |
 | [termal](https://github.com/sib-swiss/termal) |  examining MSAs in a terminal |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Phylogenetic analysis
 Tools for phylogenetic inference, tree reconstruction, and evolutionary analysis using sequences, alignments, and structural information
@@ -78,7 +85,10 @@ Tools for phylogenetic inference, tree reconstruction, and evolutionary analysis
 | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) | toolkit for processing and analyzing MSAs and phylogenies |
 | [unicore](https://github.com/steineggerlab/unicore) | phylogenetic reconstruction with structural core genes using Foldseek and ProstT5 |
 | [fasttree](https://github.com/morgannprice/fasttree) | Approximately-Maximum-Likelihood Trees for Large Alignments |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Structure-level analysis
 Tools for analysis, manipulation, validation, and characterization of protein structures, including dynamics, interfaces, pockets, and interactions
@@ -122,7 +132,10 @@ Tools for analysis, manipulation, validation, and characterization of protein st
 | [pdb2reaction](https://github.com/t-0hmura/pdb2reaction) | analyzing reaction mechanisms in enzyme complexes and small molecules with machine-learning interatomic potentials |
 | [cms-cuda](https://github.com/ullahsamee/cms-cuda) | calculate the contact molecular surface shape complementarity between proteins/binders using a GPU |
 | [Residue Interaction Network Generator (RING)](https://ring.biocomputingup.it/) | generates residue interaction networks from protein structures considering distances, angles, and chemical properties to assign contacts |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Data access
 Tools for downloading and mapping biological data from public databases like NCBI, PDB, UniProt, and AlphaFold DB
@@ -142,7 +155,10 @@ Tools for downloading and mapping biological data from public databases like NCB
 | [AFDB Structure Extractor](https://project.iith.ac.in/sharmaglab/alphafoldextractor/index.html) | download structures using AF IDs, Uniprot IDs, Locus tags, RefSeq Protein IDs and NCBI TaxIDs |
 | [PDBe MCP Servers](https://github.com/PDBeurope/PDBe-MCP-Servers) | Model Context Protocol (MCP) servers that provides seamless access to the PDB and AFDB |
 | [genome-metadata-toolkit](https://github.com/Pedrolleao/genome-metadata-toolkit) | NCBI genome assembly metadata, taxonomy lineage, and unified pipeline tools |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Structure search & comparison
@@ -168,7 +184,10 @@ Tools for protein structure search, alignment, and comparison using geometric, t
 | [IPSAE](https://github.com/DunbrackLab/IPSAE) | Scoring function for interprotein interactions in AlphaFold2 and AlphaFold3 |
 | [IPSAE2](https://github.com/DunbrackLab/IPSAE2) | ipSAE scores for protein/protein, protein/ligand, protein/nucleic-acid complexes, etc. |
 | [LIVIA](https://github.com/flyark/LIVIA) | Scripts and Browser-based tools for analyzing protein-protein interactions |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Structure prediction
@@ -208,7 +227,10 @@ Tools for protein structure prediction and biomolecular complexes
 | [OpenDDE](https://github.com/aurekaresearch/OpenDDE) | all-atom biomolecular foundation model that turns co-folding into a scalable engine for structure prediction, design, and optimization in drug discovery |
 | [AF_cache](https://github.com/clami66/AF_cache) | Nextflow pipeline for accelerating protein-protein interaction prediction using AF2 and AF3 |
 | [boltzyml](https://github.com/Ayushmania2002/boltzyml) | scripts and webserver to automate Boltz-2 input prep for ternary (Protein + Ligand + Protein) binding prediction |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Structure generation 
@@ -224,7 +246,10 @@ Tools for creating novel protein structures or complexes, with or without functi
 | [EnzymeFlow](https://github.com/WillHua127/EnzymeFlow) | generate catalytic pockets for specific substrates and catalytic reactions |
 | [GENzyme](https://github.com/WillHua127/GENzyme) | design of catalytic pockets, enzymes, and enzyme-substrate complexes for any reaction |
 | [BoltzDesign1](https://github.com/yehlincho/BoltzDesign1) |  designing protein-protein interactions and biomolecular complexes |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Protein design
@@ -258,9 +283,12 @@ Tools for AI-driven protein design, including binders, stability optimization, a
 | [RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | Generative biopolymer design with rich conditioning |
 | [TorchX](https://github.com/Mingchenchen/TorchX) | Framework for Predicting, Designing, and Scoring Biomolecular Interactions |
 | [rgi_toolkit](https://github.com/cddlab/rgi_toolkit) | Restraint-Guided Inference applied to diffusion-based biomolecular structure predictors to control distances, angles, diehedrals, geometry, custom energies, etc |
+| [TurboCraft2](https://github.com/cytokineking/TurboCraft2) | BindCraft2 fork with performance optimizations for NVIDIA GPUs and Apple Silicon |
+| []() |  |
+| []() |  |
+| []() |  |
 
-
-
+TurboCraft2
 
 # Representation learning
 Tools for computing vectorial representations of protein sequences and structures for downstream tasks
@@ -289,7 +317,10 @@ Tools for computing vectorial representations of protein sequences and structure
 | [pypropel](https://github.com/2003100127/pypropel) | sequence and structural data preprocessing, feature generation, and post-processing for model performance evaluation and visualisation |
 | [mini3di](https://github.com/althonos/mini3di) | NumPy port of the foldseek code for encoding protein structures to 3di |
 | [ESM-C](https://github.com/Biohub/esm#esmc) | protein language model that has learned representations of protein biology |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Sequence generation
 Tools for designing protein sequences 
@@ -304,6 +335,10 @@ Tools for designing protein sequences
 | [AncFlow](https://github.com/rrouz/AncFlow) | pipeline for the ancestral sequence reconstruction of clustered phylogenetic subtrees |
 | [ByProt (LM-Design)](https://github.com/bytedprotein/ByProt) | reprogramming pretrained protein LMs as generative models |
 | [EvoProtGrad](https://github.com/NREL/EvoProtGrad) | directed evolution with MCMC and protein language models |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Inverse folding
 Tools for designing protein sequences given protein backbone or structure
@@ -322,7 +357,10 @@ Tools for designing protein sequences given protein backbone or structure
 | [PottsMPNN](https://github.com/KeatingLab/PottsMPNN) | generate sequences and predict energies of mutations |
 | [DynamicMPNN](https://github.com/Alex-Abrudan/DynamicMPNN) | generates protein sequences compatible with multiple conformational states|
 | [ProtonPottsMPNN](https://github.com/christian-creator/ProtonPottsMPNN) |  designing pH-switchable binders |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Function prediction
@@ -341,6 +379,10 @@ Tools for functional annotation, active-site detection, ligand binding predictio
 | [p2rank](https://github.com/rdk/p2rank) | Protein-ligand binding site prediction from protein structure |
 | [PLACER](https://github.com/baker-laboratory/PLACER) |  local prediction of protein-ligand conformational ensembles |
 | [easifa](http://easifa.iddd.group/) | active and binding site annotations for enzymes |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Molecular simulation
 Tools for molecular dynamics, physical modeling, and analysis of trajectories
@@ -358,7 +400,10 @@ Tools for molecular dynamics, physical modeling, and analysis of trajectories
 | [moleculatio](https://moleculatio.yamlab.app) | chemoinformatics, quantum chemistry and molecular dynamics simulations or small molecules |
 | [pdb2pqr](https://github.com/Electrostatics/pdb2pqr) | automates the common tasks of preparing structures for continuum solvation calculations and biomolecular structure modeling, analysis, and simulation |
 | [CALVADOS](https://github.com/KULL-Centre/CALVADOS) | molecular dynamics simulations of intrinsically disordered proteins and proteins (check out [AF-CALVADOS](https://github.com/KULL-Centre/_2025_buelow_AF-CALVADOS) to run a simulation for any protein in the AFDB)   |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Biological data visualization
@@ -400,7 +445,10 @@ Tools for visualization of proteins, structures, alignments, phylogenies, and mo
 | [vitrify viewer](https://viewer.vitrify.ai/) | A molecule viewer in the style of Molecular Nodes, drawn live in your browser with WebGPU (See this [page](https://vitrify.ai/viewer) for more details) |
 | [chimenodes](https://github.com/anirudhbhashyam/chimenodes) | A ChimeraX bundle that emulates the look of MolecularNodes |
 | [PyMOL-Wasm](https://pdbms.altervista.org/pymol-wasm/v3/) | PyMOL running in your browser |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Molecules & cheminformatics
@@ -418,7 +466,10 @@ Tools for small-molecule representation, analysis, docking, and computational ch
 | [deepchem](https://github.com/deepchem/deepchem) | toolkit for drug discovery, materials science, quantum chemistry, and biology |
 | [nvMolKit](https://github.com/NVIDIA-Digital-Bio/nvMolKit) | GPU-accelerated library for key computational chemistry (e.g. molecular similarity, conformer generation, and geometry relaxation) |
 | [atomic-datasets](https://github.com/atomicarchitects/datasets) | an easy (and fast) API for popular 3D molecular datasets |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Machine learning 
 Tools for machine learning
@@ -435,7 +486,10 @@ Tools for machine learning
 | [LightGBM](https://github.com/microsoft/LightGBM) | high performance gradient boosting (GBT, GBDT, GBRT, GBM or MART) framework based on decision tree algorithm  | 
 | [catboost](https://github.com/catboost/catboost) | high performance Gradient Boosting on Decision Trees | 
 | [optuna](https://github.com/optuna/optuna) | a hyperparameter optimization framework | 
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 
@@ -450,7 +504,10 @@ Tools for the visualization of high-dimensional data
 | [tmap](https://github.com/reymond-group/tmap) | tree-like and fast visualization library for large, high-dimensional data set |
 | [umap](https://github.com/lmcinnes/umap) | Uniform Manifold Approximation and Projection | 
 | [tsne-cuda](https://github.com/CannyLab/tsne-cuda) | GPU Accelerated t-SNE for CUDA with Python bindings | 
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Natural Language Processing
 Tools for text analysis, information extraction, topic modeling, and semantic clustering
@@ -464,7 +521,10 @@ Tools for text analysis, information extraction, topic modeling, and semantic cl
 | [setfit](https://github.com/huggingface/setfit) | Efficient few-shot learning with Sentence Transformers |
 | [langextract](https://github.com/google/langextract) | extracting structured information from unstructured text using LLMs |
 | [TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) | mechanistic interpretability of GPT-style language models (check out this [Mech. Interp. cheatsheet](https://jrosser.co.uk/assets/TransformerLens___PyTorch_Quick_Reference.pdf)) |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 
 # Deep learning frameworks 
@@ -482,6 +542,10 @@ Tools for building, training, and deploying deep learning models
 | [Model Memory Calculator](https://huggingface.co/spaces/hf-accelerate/model-memory-usage) | estimates the GPU vRAM required to train and run inference based on model size, largest layer, training setup, and numerical precision. Use `facebook/esm2_t33_650M_UR50D` as an example for ESM2 650M parameters (check out this other [gpu_poor calculator](https://github.com/RahulSChand/gpu_poor)) |
 | [hf-mem](https://github.com/alvarobartt/hf-mem) | CLI to estimate inference memory requirements for Hugging Face models |
 | [Do I Have The VRAM?](https://github.com/cneuralnetwork/do-i-have-the-vram) | estimates exactly how much VRAM you need to run a Hugging Face model without downloading it |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Tabular data
 Tools for tabular data
@@ -494,7 +558,10 @@ Tools for tabular data
 | [skrub](https://github.com/skrub-data/skrub) | preprocessing and feature engineering for tabular machine learning (check out the [learning materials](https://skrub-data.org/skrub-materials/index.html) |
 | [dtype_diet](https://github.com/noklam/dtype_diet) | Optimize your memory consumption when using pandas by changing dtypes without data loss  |
 | [tabfm](https://github.com/google-research/tabfm) | perform zero-shot classification and regression on tabular datasets with mixed column types out-of-the-box|
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Hardware-accelerated computation
 Tools that use the GPU for scientific computing, machine learning, and large-scale similarity search
@@ -509,7 +576,10 @@ Tools that use the GPU for scientific computing, machine learning, and large-sca
 | [flash-kmeans](https://github.com/svg-project/flash-kmeans) | Fast and memory-efficient exact kmeans |
 | [flashlib](https://github.com/FlashML-org/flashlib) | Fast and memory-efficient classical machine learning (kmeans, knn, pca, svd, dbscan, hdbscan, umap, t-sne, regression, GEMM, and more) |
 | [e-means](https://github.com/facebookresearch/faiss/tree/main/contrib/e_means) A modern, robust replacement for k-means implemented in FAISS |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Statistics
 Tools for statistics 
@@ -522,7 +592,10 @@ Tools for statistics
 | [statsmodels](https://www.statsmodels.org/stable/index.html) | estimation of many different statistical models, as well as for conducting statistical tests, and statistical data exploration |
 | [pingouin](https://pingouin-stats.org/build/html/index.html#) | Statistical package |
 | [performance](https://github.com/easystats/performance) | computing indices of regression model quality and goodness of fit  |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # Data visualization
 Tools for creating static and interactive plots
@@ -550,6 +623,11 @@ Tools for creating static and interactive plots
 | [Visualize Architecture of Neural Network](https://github.com/ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network) | set of tools (like [NN-SVG](https://alexlenail.me/NN-SVG/LeNet.html)) to plot neural nets |
 | [How to Vectorize Plots from R/Python in PowerPoint](https://nalinan.medium.com/how-to-vectorize-plots-from-r-in-powerpoint-bad7c238e86a) | import a vectorized image into PowerPoint for easy manipulation (check out this [tutorial](https://www.youtube.com/watch?v=hoHkc7N6FZA&ab_channel=GenomicsBootCamp)) |
 | [pylustrator](https://github.com/rgerum/pylustrator) | interactive interface to find the best way to present your data in a figure for publication |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
+
 
 # chatbots and agents
 Tools for scientific reasoning, literature review, and biological data exploration
@@ -565,6 +643,10 @@ Tools for scientific reasoning, literature review, and biological data explorati
 | [biomni](https://github.com/snap-stanford/biomni) | Multimodal AI system for biological data analysis  |
 | [OpenScholar](https://openscilm.allen.ai/) | retrieval-augmented LM that answers scientific queries |
 | []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
 # skills
 Skills for agents
@@ -575,5 +657,8 @@ Skills for agents
 | [RFD4-Proteina Agent Skills](https://github.com/RosettaCommons/RFD4-Proteina/tree/main/skills) | skills for RFD4-Proteina |
 | [Gromacs-Everything-Skill](https://github.com/MaybeBio/Gromacs-Everything-Skill) | Claude Code skill for Gromacs，designed for Molecular Dynamics Simulation Operation & QA |
 | []() |  |
-
+| []() |  |
+| []() |  |
+| []() |  |
+| []() |  |
 
