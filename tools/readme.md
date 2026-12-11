@@ -656,7 +656,7 @@ Skills for agents
 | [schematic-figure](https://github.com/lgwrightlab/schematic-figure) | draws publication-quality scientific schematic figures as vector code |
 | [RFD4-Proteina Agent Skills](https://github.com/RosettaCommons/RFD4-Proteina/tree/main/skills) | skills for RFD4-Proteina |
 | [Gromacs-Everything-Skill](https://github.com/MaybeBio/Gromacs-Everything-Skill) | Claude Code skill for Gromacs，designed for Molecular Dynamics Simulation Operation & QA |
-| []() |  |
+| [AI skills for data visualization](https://github.com/holtzy/dataviz-skills) | skills that cover both the technical side (clean, idiomatic code) and the aesthetic side (chart choice, color, polish) of the work. |
 | []() |  |
 | []() |  |
 | []() |  |
