@@ -228,7 +228,7 @@ Tools for protein structure prediction and biomolecular complexes
 | [AF_cache](https://github.com/clami66/AF_cache) | Nextflow pipeline for accelerating protein-protein interaction prediction using AF2 and AF3 |
 | [boltzyml](https://github.com/Ayushmania2002/boltzyml) | scripts and webserver to automate Boltz-2 input prep for ternary (Protein + Ligand + Protein) binding prediction |
 | [foldism](https://github.com/hgbrian/foldism) | run AF2, ESMFold 2, OpenDDE, Mol-1, Protenix-v2 and Platofold (multi-trunk latent fusion) on modal cloud infrastructure |
-| []() |  |
+| [soupfold](https://github.com/hsjang0/soupfold) | combines pair representations from co-folding models in a common representation and generates structures from the combined representation  |
 | []() |  |
 | []() |  |
 
