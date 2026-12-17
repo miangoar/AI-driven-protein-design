@@ -229,7 +229,7 @@ Tools for protein structure prediction and biomolecular complexes
 | [boltzyml](https://github.com/Ayushmania2002/boltzyml) | scripts and webserver to automate Boltz-2 input prep for ternary (Protein + Ligand + Protein) binding prediction |
 | [foldism](https://github.com/hgbrian/foldism) | run AF2, ESMFold 2, OpenDDE, Mol-1, Protenix-v2 and Platofold (multi-trunk latent fusion) on modal cloud infrastructure |
 | [soupfold](https://github.com/hsjang0/soupfold) | combines pair representations from co-folding models in a common representation and generates structures from the combined representation  |
-| []() |  |
+| [colabfold-cuda](https://github.com/sokrypton/colabfold-cuda) | LocalFold's native CUDA ports (AF2, the AF3 lineage, ESMFold2, BioEmu2, RFD4-Proteina) and their training, standalone |
 | []() |  |
 
 
@@ -284,7 +284,7 @@ Tools for AI-driven protein design, including binders, stability optimization, a
 | [TorchX](https://github.com/Mingchenchen/TorchX) | Framework for Predicting, Designing, and Scoring Biomolecular Interactions |
 | [rgi_toolkit](https://github.com/cddlab/rgi_toolkit) | Restraint-Guided Inference applied to diffusion-based biomolecular structure predictors to control distances, angles, diehedrals, geometry, custom energies, etc |
 | [TurboCraft2](https://github.com/cytokineking/TurboCraft2) | BindCraft2 fork with performance optimizations for NVIDIA GPUs and Apple Silicon |
-| []() |  |
+| [bindcraft2-cuda](https://github.com/sanjyotshenoy/bindcraft2-cuda) | Hyper-optimized CUDA port of BindCraft2 using principles of colabfold-cuda and TurboCraft2 |
 | []() |  |
 | []() |  |
 
