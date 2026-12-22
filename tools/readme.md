@@ -85,7 +85,7 @@ Tools for phylogenetic inference, tree reconstruction, and evolutionary analysis
 | [PhyKIT](https://github.com/JLSteenwyk/PhyKIT) | toolkit for processing and analyzing MSAs and phylogenies |
 | [unicore](https://github.com/steineggerlab/unicore) | phylogenetic reconstruction with structural core genes using Foldseek and ProstT5 |
 | [fasttree](https://github.com/morgannprice/fasttree) | Approximately-Maximum-Likelihood Trees for Large Alignments |
-| []() |  |
+| [bmel](https://github.com/qiyunzhu/bmel) | Balanced Minimum Evolution (BME) in linear exectuion time for large-scale distance-based phylogenetic tree reconstruction, refinement, phylogenetic placement, tree fusing, and recursive divide-and-conquer |
 | []() |  |
 | []() |  |
 | []() |  |
