@@ -624,7 +624,7 @@ Tools for creating static and interactive plots
 | [Visualize Architecture of Neural Network](https://github.com/ashishpatel26/Tools-to-Design-or-Visualize-Architecture-of-Neural-Network) | set of tools (like [NN-SVG](https://alexlenail.me/NN-SVG/LeNet.html)) to plot neural nets |
 | [How to Vectorize Plots from R/Python in PowerPoint](https://nalinan.medium.com/how-to-vectorize-plots-from-r-in-powerpoint-bad7c238e86a) | import a vectorized image into PowerPoint for easy manipulation (check out this [tutorial](https://www.youtube.com/watch?v=hoHkc7N6FZA&ab_channel=GenomicsBootCamp)) |
 | [pylustrator](https://github.com/rgerum/pylustrator) | interactive interface to find the best way to present your data in a figure for publication |
-| []() |  |
+| [sci-vector](https://github.com/Nigmat-future/sci-vector) | Make editable scientific illustrations in PowerPoint from images, papers or a sentence. e.g. Turn a PDB ID into editable PowerPoint shape |
 | []() |  |
 | []() |  |
 | []() |  |
