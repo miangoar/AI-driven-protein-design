@@ -285,10 +285,11 @@ Tools for AI-driven protein design, including binders, stability optimization, a
 | [rgi_toolkit](https://github.com/cddlab/rgi_toolkit) | Restraint-Guided Inference applied to diffusion-based biomolecular structure predictors to control distances, angles, diehedrals, geometry, custom energies, etc |
 | [TurboCraft2](https://github.com/cytokineking/TurboCraft2) | BindCraft2 fork with performance optimizations for NVIDIA GPUs and Apple Silicon |
 | [bindcraft2-cuda](https://github.com/sanjyotshenoy/bindcraft2-cuda) | Hyper-optimized CUDA port of BindCraft2 using principles of colabfold-cuda and TurboCraft2 |
+| [ProteinHunters-CUDA](https://github.com/yehlincho/ProteinHunters-CUDA) | binder design toolkit for Protein-Hunter (cycling) and BoltzDesign1 (hallucination), supporting 11 models as designers and validators on top of colabfold-cuda |
+| []() |  |
 | []() |  |
 | []() |  |
 
-TurboCraft2
 
 # Representation learning
 Tools for computing vectorial representations of protein sequences and structures for downstream tasks
