@@ -155,7 +155,7 @@ Tools for downloading and mapping biological data from public databases like NCB
 | [AFDB Structure Extractor](https://project.iith.ac.in/sharmaglab/alphafoldextractor/index.html) | download structures using AF IDs, Uniprot IDs, Locus tags, RefSeq Protein IDs and NCBI TaxIDs |
 | [PDBe MCP Servers](https://github.com/PDBeurope/PDBe-MCP-Servers) | Model Context Protocol (MCP) servers that provides seamless access to the PDB and AFDB |
 | [genome-metadata-toolkit](https://github.com/Pedrolleao/genome-metadata-toolkit) | NCBI genome assembly metadata, taxonomy lineage, and unified pipeline tools |
-| []() |  |
+| [biosamples](https://github.com/DNALinux/biosamples) | 106 bioinformatics file formats (FASTA, FASTQ, SAM/BAM, etc) to use as a test corpus for parsers, scripts and pipelines. It includes a skill/MCP |
 | []() |  |
 | []() |  |
 | []() |  |
