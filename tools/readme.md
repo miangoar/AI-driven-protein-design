@@ -267,8 +267,6 @@ Tools for AI-driven protein design, including binders, stability optimization, a
 | [TRILL](https://github.com/martinez-zacharya/TRILL) | Generative AI Sandbox with popular models |
 | [PyPEF](https://github.com/Protein-Engineering-Framework/PyPEF) | sequence-based machine learning-assisted protein engineering |
 | [DeepProtein](https://github.com/jiaqingxie/DeepProtein) | protein Property Prediction |
-| [BindCraft](https://github.com/martinpacesa/BindCraft) | binder design  (check out the [tutorial](https://github.com/martinpacesa/BindCraft/wiki/De-novo-binder-design-with-BindCraft)) |
-| [FreeBindCraft](https://github.com/cytokineking/FreeBindCraft) | BindCraft modified to make PyRosetta use and installation optional, i.e. no license needed ([more details](https://www.ariax.bio/resources/freebindcraft-open-source-unleashed))|
 | [damietta](https://damietta.de/) | protein design toolkit |
 | [prosculpt](https://github.com/ajasja/prosculpt) | encapsulates RFDiffusion, ProteinMPNN, AlphaFold2, and Rosetta into an easy-to-use workflow |
 | [BinderFlow](https://github.com/cryoEM-CNIO/BinderFlow) | parallelised pipeline for protein binder design (i.e. RFD > ProteinMPNN > AF2 + Scoring) | 
@@ -283,11 +281,13 @@ Tools for AI-driven protein design, including binders, stability optimization, a
 | [RFD4-Proteina](https://github.com/RosettaCommons/RFD4-Proteina) | Generative biopolymer design with rich conditioning |
 | [TorchX](https://github.com/Mingchenchen/TorchX) | Framework for Predicting, Designing, and Scoring Biomolecular Interactions |
 | [rgi_toolkit](https://github.com/cddlab/rgi_toolkit) | Restraint-Guided Inference applied to diffusion-based biomolecular structure predictors to control distances, angles, diehedrals, geometry, custom energies, etc |
+| [ProteinHunters-CUDA](https://github.com/yehlincho/ProteinHunters-CUDA) | binder design toolkit for Protein-Hunter (cycling) and BoltzDesign1 (hallucination), supporting 11 models as designers and validators on top of colabfold-cuda |
 | [TurboCraft2](https://github.com/cytokineking/TurboCraft2) | BindCraft2 fork with performance optimizations for NVIDIA GPUs and Apple Silicon |
 | [bindcraft2-cuda](https://github.com/sanjyotshenoy/bindcraft2-cuda) | Hyper-optimized CUDA port of BindCraft2 using principles of colabfold-cuda and TurboCraft2 |
-| [ProteinHunters-CUDA](https://github.com/yehlincho/ProteinHunters-CUDA) | binder design toolkit for Protein-Hunter (cycling) and BoltzDesign1 (hallucination), supporting 11 models as designers and validators on top of colabfold-cuda |
-| []() |  |
-| []() |  |
+| [switchcraft](https://github.com/bjing2016/switchcraft) |  Framework for Designing State-Switching Proteins |
+| [BindCraft2](https://github.com/PacesaLab/BindCraft2) | designing a wide range of protein binder modalities |
+| [BindCraft](https://github.com/martinpacesa/BindCraft) | binder design  (check out the [tutorial](https://github.com/martinpacesa/BindCraft/wiki/De-novo-binder-design-with-BindCraft)) |
+| [FreeBindCraft](https://github.com/cytokineking/FreeBindCraft) | BindCraft modified to make PyRosetta use and installation optional, i.e. no license needed ([more details](https://www.ariax.bio/resources/freebindcraft-open-source-unleashed))|
 | []() |  |
 
 
