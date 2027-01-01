@@ -358,7 +358,7 @@ Tools for designing protein sequences given protein backbone or structure
 | [PottsMPNN](https://github.com/KeatingLab/PottsMPNN) | generate sequences and predict energies of mutations |
 | [DynamicMPNN](https://github.com/Alex-Abrudan/DynamicMPNN) | generates protein sequences compatible with multiple conformational states|
 | [ProtonPottsMPNN](https://github.com/christian-creator/ProtonPottsMPNN) |  designing pH-switchable binders |
-| []() |  |
+| [fk-mpnn](https://github.com/graeter-group/fk-mpnn) | steer inverse folding models like ProteinMPNN or LigandMPNN to various properties encoded by the sequence |
 | []() |  |
 | []() |  |
 | []() |  |
